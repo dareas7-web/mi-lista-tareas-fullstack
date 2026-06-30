@@ -1,0 +1,13 @@
+{
+  "name": "mi-primera-app",
+  "version": "1.0.0",
+  "description": "Una aplicación simple y elegante para gestionar tus tareas pendientes, con backend en Node.js y Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
